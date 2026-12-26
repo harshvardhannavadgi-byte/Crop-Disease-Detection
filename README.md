@@ -2,8 +2,6 @@
 
 ## Project Overview
 
-**Project ID:** PRJ_676
-
 Computer Vision Based Pest and Disease Detection System for Agricultural Crops using Deep Learning and Transfer Learning.
 
 The system classifies agricultural leaf images into healthy and disease categories using a fine-tuned ResNet-50 model.
@@ -155,7 +153,7 @@ Each split must contain the corresponding 16 class folders.
 Developed as part of a B.Tech Computer Engineering
 academic project.
 
-Project ID: PRJ_676
+
 
 
 ## Project Documentation
